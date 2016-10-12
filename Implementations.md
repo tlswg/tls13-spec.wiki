@@ -15,7 +15,7 @@ Wireshark | C | other | -16 | no decryption, no KeyUpdate or (updated) NewSessio
 
 # Version Negotiation
 
-As of draft-16 (to be published) version negotiation is in the "supported_versions" extension.
+As of draft-16 version negotiation is in the "supported_versions" extension.
 Versions should advertise a draft version of TLS 1.3 as {0x7f, <version-number>}.
 
 # Browsers
