@@ -12,6 +12,7 @@ miTLS | F* | C/S | -13 | EC/DHE/PSK, no HelloRetryRequest
 [Tris](https://github.com/cloudflare/tls-tris) | Go | S | -13 | ECDHE, no HelloRetryRequest
 BoringSSL | C | C/S | -13 |
 Wireshark | C | other | -16 | no decryption, no KeyUpdate or (updated) NewSessionTicket dissection
+[picotls](https://github.com/h2o/picotls)| C | C/S | -16 | ECDHE, P-256, no client-auth, no HelloRetryRequest
 
 # Version Negotiation
 
