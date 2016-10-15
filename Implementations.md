@@ -39,4 +39,4 @@ Implementation | Version | URL
 --- | --- | ---
 Tris+nginx | -13 | https://tls13.cloudflare.com 
 Tris | -13 | https://tris.filippo.io 
-[mod_nss](https://fedorahosted.org/mod_nss/) | -13 | https://tls13.crypto.mozilla.org/ 
+[mod_nss](https://fedorahosted.org/mod_nss/) | -16 | https://tls13.crypto.mozilla.org/ 
