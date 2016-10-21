@@ -37,6 +37,6 @@ Go to chrome:flags and switch the TLS max version to 1.3.
 
 Implementation | Version | URL
 --- | --- | ---
-Tris+nginx | -13 | https://tls13.cloudflare.com 
-Tris | -13 | https://tris.filippo.io 
+Tris+nginx | -13 | https://enabled.tls13.com 
+Tris | -16 | https://tris.filippo.io 
 [mod_nss](https://fedorahosted.org/mod_nss/) | -16 | https://tls13.crypto.mozilla.org/ 
