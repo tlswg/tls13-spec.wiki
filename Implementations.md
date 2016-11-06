@@ -13,6 +13,7 @@ miTLS | F* | C/S | -13 | EC/DHE/PSK, no HelloRetryRequest
 BoringSSL | C | C/S | -16 |
 Wireshark | C | other | -16 | no decryption, no KeyUpdate or (updated) NewSessionTicket dissection
 [picotls](https://github.com/h2o/picotls)| C | C/S | -18 | P-256, resumption, 0-RTT, no client-auth, no HelloRetryRequest
+[rustls](https://github.com/ctz/rustls) | Rust | C | -18 | experimental only. P-256/P-384/curve25519, but no authentication, no 0-RTT, no HRR. Tested against picotls |
 
 # Version Negotiation
 
