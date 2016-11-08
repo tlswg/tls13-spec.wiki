@@ -9,7 +9,7 @@ name | language | role(s) | [[version|Implementations#version-negotiation]] | fe
 [nqsb](https://github.com/mirleft/ocaml-tls/tree/tls13) | OCaml | C/S | -11 | PSK/DHE-PSK, no EC*, no client auth, no 0RTT -- live server at tls13test.nqsb.io port 4433, records traces, ping [@hannesm](https://github.com/hannesm), contains a static PSK/DHE_PSK token: id: 0x0000 secret: 0x000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f
 ProtoTLS | JavaScript | C/S | -13 | EC/DHE/PSK, no HelloRetryRequest
 miTLS | F* | C/S | -13 | EC/DHE/PSK, no HelloRetryRequest
-[Tris](https://github.com/cloudflare/tls-tris) | Go | S | -16 | ECDHE, no HelloRetryRequest
+[Tris](https://github.com/cloudflare/tls-tris) | Go | S | -14 to -18 | ECDHE, no HelloRetryRequest
 BoringSSL | C | C/S | -16 |
 Wireshark | C | other | -16 | no decryption, no KeyUpdate or (updated) NewSessionTicket dissection
 [picotls](https://github.com/h2o/picotls)| C | C/S | -18 | P-256, resumption, 0-RTT, no client-auth, no HelloRetryRequest
