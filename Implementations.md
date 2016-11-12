@@ -42,3 +42,4 @@ Tris+nginx | -16 | https://enabled.tls13.com
 Tris | -16 | https://tris.filippo.io 
 [mod_nss](https://fedorahosted.org/mod_nss/) | -16 | https://tls13.crypto.mozilla.org/ 
 [mod_nss](https://fedorahosted.org/mod_nss/) | -18 | https://franziskuskiefer.de:9913/
+BoringSSL | -18 | https://tls.ctf.network/
