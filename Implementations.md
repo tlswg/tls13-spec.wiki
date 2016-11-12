@@ -4,8 +4,9 @@ Here's a list of implementations of TLS 1.3.  Add your own.  Talk to [@martintho
 
 name | language | role(s) | [[version|Implementations#version-negotiation]] | features/limitations
 --- | --- | --- | --- | ---
-[NSS](https://hg.mozilla.org/projects/nss) | C | C/S | -18 | FF2048, P-256, HelloRetryRequest, resumption, 0-RTT
-[Mint](https://github.com/bifurcation/mint) | Go | C/S | -13 | PSK resumption
+[NSS](https://hg.mozilla.org/projects/nss) | C | C/S | -18 | FF2048, P-256, X25519, HelloRetryRequest, resumption, 0-RTT
+[Firefox] | C | C | -16 | FF2048, P-256, X25519, HelloRetryRequest, resumption, 0-RTT
+[Mint](https://github.com/bifurcation/mint) | Go | C/S | -18 | PSK resumption
 [nqsb](https://github.com/mirleft/ocaml-tls/tree/tls13) | OCaml | C/S | -11 | PSK/DHE-PSK, no EC*, no client auth, no 0RTT -- live server at tls13test.nqsb.io port 4433, records traces, ping [@hannesm](https://github.com/hannesm), contains a static PSK/DHE_PSK token: id: 0x0000 secret: 0x000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f
 ProtoTLS | JavaScript | C/S | -13 | EC/DHE/PSK, no HelloRetryRequest
 miTLS | F* | C/S | -13 | EC/DHE/PSK, no HelloRetryRequest
@@ -26,7 +27,7 @@ Versions should advertise a draft version of TLS 1.3 as {0x7f, <version-number>}
 
 Need FF Nightly, uses NSS, updated periodically. Nightly is -16, Aurora is -15.
 
-Go to about:config and set `security.tls.version.max` version to 4.
+In Aurora, go to about:config and set `security.tls.version.max` version to 4. On by default in Nightly.
 
 ## Chrome
 
