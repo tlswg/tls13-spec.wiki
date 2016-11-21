@@ -15,7 +15,7 @@ BoringSSL | C | C/S | -16 |
 Wireshark | C | other | -16 | no decryption, no KeyUpdate or (updated) NewSessionTicket dissection
 [picotls](https://github.com/h2o/picotls)| C | C/S | -18 | P-256, resumption, 0-RTT, no client-auth, no HelloRetryRequest
 [rustls](https://github.com/ctz/rustls) | Rust | C | -18 | experimental only. P-256/P-384/curve25519, but no authentication, no 0-RTT, no HRR. Tested against picotls |
-[Haskell tls](https://github.com/kazu-yamamoto/hs-tls/tree/tls13) | Haskell | C | -18 | ECDHE, no HRR yet
+[Haskell tls](https://github.com/kazu-yamamoto/hs-tls/tree/tls13) | Haskell | C | -18 | ECDHE, P-* and X25519, no HRR yet
 
 # Version Negotiation
 
