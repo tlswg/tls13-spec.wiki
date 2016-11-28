@@ -15,7 +15,7 @@ miTLS | F* | C/S | -13 | EC/DHE/PSK, no HelloRetryRequest
 Wireshark | C | other | -16 | no decryption, no KeyUpdate or (updated) NewSessionTicket dissection
 [picotls](https://github.com/h2o/picotls)| C | C/S | -18 | P-256, X25519, HelloRetryRequest, resumption, 0-RTT
 [rustls](https://github.com/ctz/rustls) | Rust | C/S | -18 | P-256/P-384/curve25519, HRR only impl by server. Tested against picotls/Tris |
-[Haskell tls](https://github.com/kazu-yamamoto/hs-tls/tree/tls13) | Haskell | C | -18 | ECDHE w/ P-* and X25519, HRR
+[Haskell tls](https://github.com/kazu-yamamoto/hs-tls/tree/tls13) | Haskell | C | -18 | ECDHE w/ P-* and X25519, HRR, PSK
 
 # Version Negotiation
 
