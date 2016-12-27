@@ -11,7 +11,7 @@ name | language | role(s) | [[version|Implementations#version-negotiation]] | fe
 ProtoTLS | JavaScript | C/S | -13 | EC/DHE/PSK, no HelloRetryRequest
 miTLS | F* | C/S | -13 | EC/DHE/PSK, no HelloRetryRequest
 [Tris](https://github.com/cloudflare/tls-tris) | Go | S | -18 | ECDHE/PSK/0-RTT, no HelloRetryRequest
-[BoringSSL](https://boringssl.googlesource.com/boringssl/) | C | C/S | -18 |
+[BoringSSL](https://boringssl.googlesource.com/boringssl/) | C | C/S | -18 |  P-256, X25519, HelloRetryRequest, resumption
 Wireshark | C | other | -16 | no decryption, no KeyUpdate or (updated) NewSessionTicket dissection
 [picotls](https://github.com/h2o/picotls)| C | C/S | -18 | P-256, X25519, HelloRetryRequest, resumption, 0-RTT
 [rustls](https://github.com/ctz/rustls) | Rust | C/S | -18 | P-256/P-384/curve25519, HRR only impl by server. Tested against picotls/Tris |
