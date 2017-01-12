@@ -14,7 +14,7 @@ miTLS | F* | C/S | -13 | EC/DHE/PSK, no HelloRetryRequest
 [BoringSSL](https://boringssl.googlesource.com/boringssl/) | C | C/S | -18 |  P-256, X25519, HelloRetryRequest, resumption
 Wireshark | C | other | -16 | no decryption, no KeyUpdate or (updated) NewSessionTicket dissection
 [picotls](https://github.com/h2o/picotls)| C | C/S | -18 | P-256, X25519, HelloRetryRequest, resumption, 0-RTT
-[rustls](https://github.com/ctz/rustls) | Rust | C/S | -18 | P-256/P-384/curve25519, HRR only impl by server. Tested against picotls/Tris |
+[rustls](https://github.com/ctz/rustls) | Rust | C/S | -18 | P-256/P-384/curve25519, HRR, resumption. Tested against picotls/Tris |
 [Haskell tls](https://github.com/kazu-yamamoto/hs-tls/tree/tls13) | Haskell | C/S | -18 | (EC)DHE w/ P* X* and FF*, full, HRR, PSK, 0RTT
 [Leto](https://github.com/Drawaes/Leto/tree/master) | C# | S | -18 | DHE, X25519, AES, no PSK no 0RTT. Tested against NSS
 
