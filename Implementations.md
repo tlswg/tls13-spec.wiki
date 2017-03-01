@@ -47,3 +47,4 @@ Tris | -16 | https://tris.filippo.io
 BoringSSL | -18 | https://tls.ctf.network/
 rustls+nginx | -18 | https://rustls.jbp.io/
 picotls+H2O | -18 | https://h2o.examp1e.net
+Haskell tls | -18 | https://www.mew.org/
