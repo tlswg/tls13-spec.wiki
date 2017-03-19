@@ -14,7 +14,7 @@ miTLS | F* | C/S | -13 | EC/DHE/PSK, no HelloRetryRequest
 [BoringSSL](https://boringssl.googlesource.com/boringssl/) | C | C/S | -18 |  P-256, X25519, HelloRetryRequest, resumption
 Wireshark | C | other | -18 | Full decryption and -18 dissection support since v2.3.0rc0-2345-g6cc7a7031d ([keylog format proposal](https://bugzilla.mozilla.org/show_bug.cgi?id=1287711)). Missing NST TicketEarlyData and CertificateRequest exts. Missing ChaCha20-Poly1305 decryption. [Tracking bug](https://bugs.wireshark.org/bugzilla/show_bug.cgi?id=12779)
 [picotls](https://github.com/h2o/picotls)| C | C/S | -18 | P-256, X25519, HelloRetryRequest, resumption, 0-RTT
-[rustls](https://github.com/ctz/rustls) | Rust | C/S | -18 | P-256/P-384/curve25519, HRR, resumption. Tested against picotls/Tris |
+[rustls](https://github.com/ctz/rustls) | Rust | C/S | -19 | P-256/P-384/curve25519, HRR, resumption |
 [Haskell tls](https://github.com/kazu-yamamoto/hs-tls/tree/tls13) | Haskell | C/S | -18 | (EC)DHE w/ P* X* and FF*, full, HRR, PSK, 0RTT
 [Leto](https://github.com/Drawaes/Leto/tree/master) | C# | S | -18 | DHE, X25519, AES, no PSK no 0RTT. Tested against NSS
 [OpenSSL](https://www.openssl.org) | C | C/S | -19 | P-256, X25519, HelloRetryRequest, resumption, 0-RTT
