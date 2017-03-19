@@ -49,3 +49,4 @@ rustls+nginx | -18 | https://rustls.jbp.io/
 picotls+H2O | -18 | https://h2o.examp1e.net
 Haskell tls | -18 | https://www.mew.org/
 OpenSSL+nghttpx | -19 | https://nghttp2.org:13443/
+OpenSSL+nginx | -18 | https://www.henrock.net/
