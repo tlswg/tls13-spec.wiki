@@ -27,7 +27,7 @@ Versions should advertise a draft version of TLS 1.3 as {0x7f, <version-number>}
 
 ## Firefox
 
-Need FF Nightly, uses NSS, updated periodically. Nightly is -18, Aurora is -18. TLS 1.3 is on by default in Nightly and Aurora.
+Available in all versions.  TLS 1.3 is disabled by default on the Release channel (set security.tls.version.max to 4 in about:config to enable it).
 
 ## Chrome
 
