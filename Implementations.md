@@ -17,6 +17,7 @@ Wireshark | C | other | -19 | Full decryption and -19 dissection support since v
 [Haskell tls](https://github.com/kazu-yamamoto/hs-tls/tree/tls13-19) | Haskell | C/S | -19 | (EC)DHE w/ P* and X*, full, HRR, PSK, 0RTT
 [Leto](https://github.com/Drawaes/Leto/tree/master) | C# | S | -18 | DHE, X25519, AES, no PSK no 0RTT. Tested against NSS
 [OpenSSL](https://www.openssl.org) | C | C/S | -19 | P-256, X25519, HelloRetryRequest, resumption, 0-RTT
+[wolfSSL](https://www.wolfssl.com) | C | C/S | -18 | P-256, P-384, HelloRetryRequest, resumption, KeyUpdate
 
 # Version Negotiation
 
