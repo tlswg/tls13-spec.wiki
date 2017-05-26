@@ -14,7 +14,7 @@ miTLS | F* | C/S | -13 | EC/DHE/PSK, no HelloRetryRequest
 Wireshark | C | other | -20 | Full decryption and -19 dissection support since v2.3.0rc0-2802-gf6e04681fc ([keylog format proposal](https://bugzilla.mozilla.org/show_bug.cgi?id=1287711)), -20 since v2.3.0rc0-3395-g0807e50f69. Missing ChaCha20-Poly1305 decryption, missing 0RTT trial decryption. [Tracking bug](https://bugs.wireshark.org/bugzilla/show_bug.cgi?id=12779)
 [picotls](https://github.com/h2o/picotls)| C | C/S | -18 | P-256, X25519, HelloRetryRequest, resumption, 0-RTT
 [rustls](https://github.com/ctz/rustls) | Rust | C/S | -20 | P-256/P-384/curve25519, HRR, resumption |
-[Haskell tls](https://github.com/kazu-yamamoto/hs-tls/tree/tls13-19) | Haskell | C/S | -19 | (EC)DHE w/ P* and X*, full, HRR, PSK, 0RTT
+[Haskell tls](https://github.com/kazu-yamamoto/hs-tls/tree/tls13-20) | Haskell | C/S | -20 | (EC)DHE w/ P* and X*, full, HRR, PSK, 0RTT
 [Leto](https://github.com/Drawaes/Leto/tree/master) | C# | S | -18 | DHE, X25519, AES, no PSK no 0RTT. Tested against NSS
 [OpenSSL](https://www.openssl.org) | C | C/S | -20 | P-256, X25519, HelloRetryRequest, resumption, 0-RTT
 [wolfSSL](https://www.wolfssl.com) | C | C/S | -18 | P-256, P-384, HelloRetryRequest, resumption, KeyUpdate
