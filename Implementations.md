@@ -40,7 +40,7 @@ Go to chrome:flags and switch the TLS max version to 1.3.
 
 Implementation | Version | URL
 --- | --- | ---
-Tris+nginx | -16 | https://enabled.tls13.com 
+Tris+nginx | -18 | https://enabled.tls13.com 
 Tris | -16 | https://tris.filippo.io 
 [mod_nss](https://fedorahosted.org/mod_nss/) | -18 | https://tls13.crypto.mozilla.org/ 
 [mod_nss](https://fedorahosted.org/mod_nss/) | -20 | https://franziskuskiefer.de:9913/
