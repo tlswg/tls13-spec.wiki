@@ -48,5 +48,6 @@ BoringSSL | -18 | https://tls.ctf.network/
 rustls+nginx | -18 | https://rustls.jbp.io/
 picotls+H2O | -18 | https://h2o.examp1e.net
 Haskell tls | -18 | https://www.mew.org/
+Haskell tls | -21 | https://www.mew.org:13443/
 OpenSSL+nghttpx | -20 | https://nghttp2.org:13443/
 OpenSSL+nginx | -18 | https://www.henrock.net/
