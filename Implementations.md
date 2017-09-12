@@ -37,6 +37,14 @@ Need Chrome Ver. 57 or Canary, uses BoringSSL.
 
 Go to chrome:flags and switch the TLS max version to 1.3.
 
+## Safari
+
+Need macOS High Sierra or iOS 11.
+
+On macOS, execute: defaults write /Library/Preferences/com.apple.networkd tcp_connect_enable_tls13 1
+
+On iOS, install the following profile: https://developer.apple.com/go/?id=tls13-mobile-profile
+
 # Test servers
 
 Implementation | Version | URL
