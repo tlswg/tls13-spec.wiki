@@ -23,25 +23,25 @@ miTLS | F* | C/S | -21 | EC/DHE/PSK/0-RTT, no RSA-PSS
 # Version Negotiation
 
 As of draft-16 version negotiation is in the "supported_versions" extension.
-Versions should advertise a draft version of TLS 1.3 as {0x7f, <version-number>} (for draft-16: {0x7f, 10}).
+Versions should advertise a draft version of TLS 1.3 as `{0x7f, <version-number>}` (for draft-16: {0x7f, 10}).
 
 # Browsers
 
 ## Firefox
 
-Available in all versions.  TLS 1.3 is disabled by default on the Release channel (set security.tls.version.max to 4 in about:config to enable it).
+Available in all versions.  TLS 1.3 is disabled by default on the Release channel (set `security.tls.version.max` to 4 in `about:config` to enable it).
 
 ## Chrome
 
-Need Chrome Ver. 57 or Canary, uses BoringSSL.
+Need Chrome Ver. 57 or Canary, uses BoringSSL (draft -18).
 
-Go to chrome:flags and switch the TLS max version to 1.3.
+Go to `chrome://flags/#tls13-variant` and set the TLS 1.3 variant to `Enabled (Draft)` (observed in Chromium 61).
 
 ## Safari
 
 Need macOS High Sierra or iOS 11.
 
-On macOS, execute: defaults write /Library/Preferences/com.apple.networkd tcp_connect_enable_tls13 1
+On macOS, execute: `defaults write /Library/Preferences/com.apple.networkd tcp_connect_enable_tls13 1`
 
 On iOS, install the following profile: https://developer.apple.com/go/?id=tls13-mobile-profile
 
