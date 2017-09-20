@@ -39,7 +39,7 @@ Go to `chrome://flags/#tls13-variant` and set the TLS 1.3 variant to `Enabled (D
 
 ## Safari
 
-Need macOS High Sierra or iOS 11.
+Need macOS High Sierra or iOS 11. [draft -18](https://mailarchive.ietf.org/arch/msg/tls/38hn9mRARfDpNdwVKXSpCFhRXs4)
 
 On macOS, execute: `defaults write /Library/Preferences/com.apple.networkd tcp_connect_enable_tls13 1`
 
