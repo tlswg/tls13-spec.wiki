@@ -2,7 +2,7 @@ Here's a list of implementations of TLS 1.3.  Add your own.  Talk to [@martintho
 
 # Implementations
 
-name | language | role(s) | [[version|Implementations#version-negotiation]] | features/limitations
+name | language | role(s) | [version](Implementations#version-negotiation) | features/limitations
 --- | --- | --- | --- | ---
 [NSS](https://hg.mozilla.org/projects/nss) | C | C/S | -18 | Almost everything, except post-handshake auth and key update
 [Mint](https://github.com/bifurcation/mint) | Go | C/S | -18 | PSK resumption, 0-RTT, HRR
