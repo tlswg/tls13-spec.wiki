@@ -4,7 +4,7 @@ Here's a list of implementations of TLS 1.3.  Add your own.  Talk to [@martintho
 
 name | language | role(s) | [version](Implementations#version-negotiation) | features/limitations
 --- | --- | --- | --- | ---
-[NSS](https://hg.mozilla.org/projects/nss) | C | C/S | -21 | Almost everything, except post-handshake auth and key update
+[NSS](https://hg.mozilla.org/projects/nss) | C | C/S | -22 | Almost everything, except post-handshake auth and key update
 [Mint](https://github.com/bifurcation/mint) | Go | C/S | -18 | PSK resumption, 0-RTT, HRR
 [nqsb](https://github.com/mirleft/ocaml-tls/tree/tls13) | OCaml | C/S | -11 | PSK/DHE-PSK, no EC*, no client auth, no 0RTT -- live server at tls13test.nqsb.io port 4433, records traces, ping [@hannesm](https://github.com/hannesm), contains a static PSK/DHE_PSK token: id: 0x0000 secret: 0x000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f
 ProtoTLS | JavaScript | C/S | -13 | EC/DHE/PSK, no HelloRetryRequest
@@ -50,7 +50,7 @@ On iOS, install the following profile: https://developer.apple.com/go/?id=tls13-
 Implementation | Version | URL
 --- | --- | ---
 Tris+nginx | -18 | https://enabled.tls13.com 
-[mod_nss](https://fedorahosted.org/mod_nss/) | -21 | https://tls13.crypto.mozilla.org/ 
+[mod_nss](https://fedorahosted.org/mod_nss/) | -22 | https://tls13.crypto.mozilla.org/ 
 [mod_nss](https://fedorahosted.org/mod_nss/) | -20 | https://franziskuskiefer.de:9913/
 BoringSSL | -18 | https://tls.ctf.network/
 rustls+nginx | -18 | https://rustls.jbp.io/
