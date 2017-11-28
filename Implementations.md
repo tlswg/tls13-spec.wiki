@@ -49,7 +49,7 @@ On iOS, install the following profile: https://developer.apple.com/go/?id=tls13-
 
 Implementation | Version | URL
 --- | --- | ---
-Tris+nginx | -18 | https://enabled.tls13.com 
+BoringSSL+nginx | -18 | https://enabled.tls13.com 
 [mod_nss](https://fedorahosted.org/mod_nss/) | -22 | https://tls13.crypto.mozilla.org/ 
 [mod_nss](https://fedorahosted.org/mod_nss/) | -20 | https://franziskuskiefer.de:9913/
 BoringSSL | -18 | https://tls.ctf.network/
