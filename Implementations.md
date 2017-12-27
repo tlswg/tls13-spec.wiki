@@ -60,5 +60,5 @@ Haskell tls | -21 | https://www.mew.org:13443/
 OpenSSL+nghttpx | -20 | https://nghttp2.org:13443/
 OpenSSL+nginx | -18 | https://www.henrock.net/
 OpenSSL | -18 | https://tls13.baishancloud.com/
-OpenSSL | -21 | https://tls13.baishancloud.com:44344/
+OpenSSL | -22 | https://tls13.baishancloud.com:44344/
 OpenSSL+lighttpd | -18 | https://tls14.com/
