@@ -14,7 +14,7 @@ miTLS | F* | C/S | -21 | EC/DHE/PSK/0-RTT, no RSA-PSS
 [Wireshark](https://www.wireshark.org) | C | other | -18 to -22 | Full decryption and dissection support for drafts 19-21 since 2.4.0 ([keylog format proposal](https://bugzilla.mozilla.org/show_bug.cgi?id=1287711)). In git master and backported: -18 since 2.4.2, -22 since 2.4.3. Missing 0RTT trial decryption. [Tracking bug](https://bugs.wireshark.org/bugzilla/show_bug.cgi?id=12779).
 [picotls](https://github.com/h2o/picotls)| C | C/S | -21 | P-256, X25519, HelloRetryRequest, resumption, 0-RTT
 [rustls](https://github.com/ctz/rustls) | Rust | C/S | -22 | P-256/P-384/curve25519, HRR, resumption |
-[Haskell tls](https://github.com/kazu-yamamoto/hs-tls/tree/tls13) | Haskell | C/S | -21 | ECDHE w/ P* and X*, full, HRR, PSK, 0RTT
+[Haskell tls](https://github.com/kazu-yamamoto/hs-tls/tree/tls13) | Haskell | C/S | -23 | ECDHE w/ P* and X*, full, HRR, PSK, 0RTT
 [Leto](https://github.com/Drawaes/Leto/tree/master) | C# | S | -18 | DHE, X25519, AES, no PSK no 0RTT. Tested against NSS
 [OpenSSL](https://www.openssl.org) | C | C/S | -22 | P-256, X25519, HelloRetryRequest, resumption, 0-RTT
 [wolfSSL](https://www.wolfssl.com) | C | C/S | -18 or -21 | P-256, P-384, X25519, HelloRetryRequest, resumption, KeyUpdate, 0-RTT, Post-Handshake Auth
@@ -55,8 +55,7 @@ BoringSSL+nginx | -22, -23 | https://enabled.tls13.com
 BoringSSL | -18 | https://tls.ctf.network/
 rustls+nginx | -22 | https://rustls.jbp.io/
 picotls+H2O | -18 | https://h2o.examp1e.net
-Haskell tls | -18 | https://www.mew.org/
-Haskell tls | -21 | https://www.mew.org:13443/
+Haskell tls | -23 | https://mew.org/
 OpenSSL+nghttpx | -20 | https://nghttp2.org:13443/
 OpenSSL+nginx | -18 | https://www.henrock.net/
 OpenSSL | -18 | https://tls13.baishancloud.com/
