@@ -57,7 +57,6 @@ rustls+nginx | -22 | https://rustls.jbp.io/
 picotls+H2O | -18 | https://h2o.examp1e.net
 Haskell tls | -23 | https://mew.org/
 OpenSSL+nghttpx | -20 | https://nghttp2.org:13443/
-OpenSSL+nginx | -18 | https://www.henrock.net/
 OpenSSL | -18 | https://tls13.baishancloud.com/
 OpenSSL | -22 | https://tls13.baishancloud.com:44344/
 OpenSSL+lighttpd | -18 | https://tls14.com/
