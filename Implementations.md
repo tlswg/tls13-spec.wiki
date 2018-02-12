@@ -9,7 +9,7 @@ name | language | role(s) | [version](Implementations#version-negotiation) | fea
 [nqsb](https://github.com/mirleft/ocaml-tls/tree/tls13) | OCaml | C/S | -11 | PSK/DHE-PSK, no EC*, no client auth, no 0RTT -- live server at tls13test.nqsb.io port 4433, records traces, ping [@hannesm](https://github.com/hannesm), contains a static PSK/DHE_PSK token: id: 0x0000 secret: 0x000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f
 ProtoTLS | JavaScript | C/S | -13 | EC/DHE/PSK, no HelloRetryRequest
 miTLS | F* | C/S | -21 | EC/DHE/PSK/0-RTT, no RSA-PSS 
-[Tris](https://github.com/cloudflare/tls-tris) | Go | S | -18 | ECDHE/PSK/0-RTT, no HelloRetryRequest
+[Tris](https://github.com/cloudflare/tls-tris) | Go | S | -22 | ECDHE/PSK/0-RTT, no HelloRetryRequest
 [BoringSSL](https://boringssl.googlesource.com/boringssl/) | C | C/S | -18 |  P-256, X25519, HelloRetryRequest, resumption
 [Wireshark](https://www.wireshark.org) | C | other | -18 to -23 | Full decryption and dissection support for drafts 19-21 since 2.4.0 ([keylog format proposal](https://bugzilla.mozilla.org/show_bug.cgi?id=1287711)). In git master and backported: -18 since 2.4.2, -22 since 2.4.3, -23 since 2.4.5. Missing 0RTT trial decryption. [Tracking bug](https://bugs.wireshark.org/bugzilla/show_bug.cgi?id=12779).
 [picotls](https://github.com/h2o/picotls)| C | C/S | -21 | P-256, X25519, HelloRetryRequest, resumption, 0-RTT
