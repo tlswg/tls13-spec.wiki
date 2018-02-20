@@ -60,3 +60,4 @@ OpenSSL+nghttpx | -20 | https://nghttp2.org:13443/
 OpenSSL | -18 | https://tls13.baishancloud.com/
 OpenSSL | -22 | https://tls13.baishancloud.com:44344/
 OpenSSL+lighttpd | -18 | https://tls14.com/
+OpenSSL | -21 | https://tls13.akamai.io/
