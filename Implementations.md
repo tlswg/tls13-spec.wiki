@@ -34,7 +34,7 @@ Available in all versions.  TLS 1.3 is disabled by default on the Release channe
 
 ## Chrome
 
-Need Chrome Ver. 57 or Canary, uses BoringSSL (draft -18).
+Need Chrome Version 57, uses BoringSSL (draft -18). Chrome 65 has implemented draft-22 and draft-23.
 
 Go to `chrome://flags/#tls13-variant` and set the TLS 1.3 variant to `Enabled (Draft)` (observed in Chromium 61).
 
