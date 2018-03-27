@@ -51,7 +51,7 @@ On iOS, install the following profile: https://developer.apple.com/go/?id=tls13-
 Implementation | Version | URL
 --- | --- | ---
 BoringSSL+nginx | -22, -23 | https://enabled.tls13.com 
-[mod_nss](https://fedorahosted.org/mod_nss/) | -23 | https://tls13.crypto.mozilla.org/ 
+[mod_nss](https://fedorahosted.org/mod_nss/) | -26 | https://tls13.crypto.mozilla.org/ 
 BoringSSL | -18 | https://tls.ctf.network/
 rustls+nginx | -22 | https://rustls.jbp.io/
 picotls+H2O | -18 | https://h2o.examp1e.net
