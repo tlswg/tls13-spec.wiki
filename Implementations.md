@@ -10,11 +10,11 @@ name | language | role(s) | [version](Implementations#version-negotiation) | fea
 ProtoTLS | JavaScript | C/S | -13 | EC/DHE/PSK, no HelloRetryRequest
 miTLS | F* | C/S | -21 | EC/DHE/PSK/0-RTT, no RSA-PSS 
 [Tris](https://github.com/cloudflare/tls-tris) | Go | S | -22 | ECDHE/PSK/0-RTT, no HelloRetryRequest
-[BoringSSL](https://boringssl.googlesource.com/boringssl/) | C | C/S | -18 |  P-256, X25519, HelloRetryRequest, resumption
+[BoringSSL](https://boringssl.googlesource.com/boringssl/) | C | C/S | -23 |  P-256, X25519, HelloRetryRequest, resumption
 [Wireshark](https://www.wireshark.org) | C | other | -18 to -26 | Full decryption and dissection support for drafts 19-21 since 2.4.0 ([keylog format](https://developer.mozilla.org/en-US/docs/Mozilla/Projects/NSS/Key_Log_Format)). Supports -18 since 2.4.2, -22 since 2.4.3, -23 since 2.4.5, -24/-25/-26 (+0RTT trial decryption) since 2.5.1. [Tracking bug](https://bugs.wireshark.org/bugzilla/show_bug.cgi?id=12779).
 [picotls](https://github.com/h2o/picotls)| C | C/S | -18,-21,-23,-26 | P-256, X25519, HelloRetryRequest, resumption, 0-RTT
 [rustls](https://github.com/ctz/rustls) | Rust | C/S | -22 | P-256/P-384/curve25519, HRR, resumption |
-[Haskell tls](https://github.com/kazu-yamamoto/hs-tls/tree/tls13) | Haskell | C/S | -23 | ECDHE w/ P* and X*, full, HRR, PSK, 0RTT
+[Haskell tls](https://github.com/kazu-yamamoto/hs-tls/tree/tls13) | Haskell | C/S | -26 | ECDHE w/ P* and X*, full, HRR, PSK, 0RTT
 [Leto](https://github.com/Drawaes/Leto/tree/master) | C# | S | -18 | DHE, X25519, AES, no PSK no 0RTT. Tested against NSS
 [OpenSSL](https://www.openssl.org) | C | C/S | -26 | P-256, X25519, X448, Ed25519, Ed448, HelloRetryRequest, resumption, PSK, 0-RTT, CCS, cookies, stateless server, Post-handshake auth, KeyUpdate, RSA-PSS certs
 [wolfSSL](https://www.wolfssl.com) | C | C/S | -18 or -22 | P-256, P-384, X25519, HelloRetryRequest, resumption, KeyUpdate, 0-RTT, Post-Handshake Auth
@@ -51,14 +51,14 @@ On iOS, install the following profile: https://developer.apple.com/go/?id=tls13-
 
 Implementation | Version | URL
 --- | --- | ---
-BoringSSL+nginx | -22, -23 | https://enabled.tls13.com 
+BoringSSL+nginx | -23 | https://enabled.tls13.com 
 [mod_nss](https://fedorahosted.org/mod_nss/) | -26 | https://tls13.crypto.mozilla.org/ 
-BoringSSL | -18 | https://tls.ctf.network/
+BoringSSL | -22, -23 | https://tls.ctf.network/
 rustls+nginx | -22 | https://rustls.jbp.io/
 picotls+H2O | -18 | https://h2o.examp1e.net
-Haskell tls | -23 | https://mew.org/
-OpenSSL+nghttpx | -20 | https://nghttp2.org:13443/
+Haskell tls | -26 | https://mew.org/
+OpenSSL+nghttpx | -20 | https://nghttp2.org:13443/ (defunct?)
 OpenSSL | -18 | https://tls13.baishancloud.com/
 OpenSSL | -22 | https://tls13.baishancloud.com:44344/
-OpenSSL+nginx | -23 | https://tls14.com/
+OpenSSL+lighttpd | -26 | https://tls14.com/
 OpenSSL | -21 | https://tls13.akamai.io/
