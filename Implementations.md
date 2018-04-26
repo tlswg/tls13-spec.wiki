@@ -60,4 +60,4 @@ Haskell tls | -26 | https://mew.org/
 OpenSSL | -18 | https://tls13.baishancloud.com/
 OpenSSL | -22 | https://tls13.baishancloud.com:44344/
 OpenSSL+nginx | -23 | https://tls14.com/
-OpenSSL | -21 | https://tls13.akamai.io/
+OpenSSL | -23 | https://tls13.akamai.io/
