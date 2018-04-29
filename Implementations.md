@@ -59,5 +59,5 @@ picotls+H2O | -18 | https://h2o.examp1e.net
 Haskell tls | -26 | https://mew.org/
 OpenSSL | -18 | https://tls13.baishancloud.com/
 OpenSSL | -22 | https://tls13.baishancloud.com:44344/
-OpenSSL+nginx | -23 | https://tls14.com/
+OpenSSL+nginx | -26 | https://tls14.com/
 OpenSSL | -23 | https://tls13.akamai.io/
