@@ -57,7 +57,7 @@ BoringSSL+nginx | -23 | https://enabled.tls13.com
 BoringSSL | -22, -23 | https://tls.ctf.network/
 rustls+nginx | -22 | https://rustls.jbp.io/
 picotls+H2O | -18 | https://h2o.examp1e.net
-Haskell tls | -26 | https://mew.org/
+Haskell tls | -28 | https://mew.org/
 OpenSSL | -18 | https://tls13.baishancloud.com/
 OpenSSL | -22 | https://tls13.baishancloud.com:44344/
 OpenSSL+nginx | -26 | https://tls14.com/
