@@ -20,7 +20,7 @@ miTLS | F* | C/S | -21 | EC/DHE/PSK/0-RTT, no RSA-PSS
 [wolfSSL](https://www.wolfssl.com) | C | C/S | -18/-22/-23/-26/-28 | P-256, P-384, X25519, Ed25519, HelloRetryRequest, resumption, PSK, 0-RTT, CCS, cookies, stateless server, Post-Handshake Auth, KeyUpdate
 [GnuTLS](https://www.gnutls.org) | C | C/S | -26 | P-256, P-384, X25519, FFDHE, RSA-PSS (keys and certs), HelloRetryRequest, KeyUpdate, Post-Handshake Auth
 [tlslite-ng](https://github.com/tomato42/tlslite-ng) | Python | C/S | -26 | ECDHE (all), EdDHE (X25519, X448), FFDHE (all), AES-GCM, Chacha20, HelloRetryRequest, RSA, RSA-PSS keys and certificate signatures, cookie extension, CCS, PSK, resumption
-[tlsfuzzer](https://github.com/tomato42/tlsfuzzer) | Python | C (other) | -26 | ECDHE (all), EdDHE (x25519, X448), FFDHE (all), AES-GCM, Chacha20, RSA
+[tlsfuzzer](https://github.com/tomato42/tlsfuzzer) | Python | C (other) | -26 | ECDHE (all), EdDHE (x25519, X448), FFDHE (all), AES-GCM, Chacha20, RSA, HelloRetryRequest, CCS, cookie extension
 [SwiftTLS](https://github.com/nsc/SwiftTLS) | Swift | C/S | -26,-28 |  ECDHE, P-256, 0-RTT, HelloRetryRequest
 
 # Version Negotiation
