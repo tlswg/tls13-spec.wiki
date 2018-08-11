@@ -13,7 +13,7 @@ miTLS | F* | C/S | -21 | EC/DHE/PSK/0-RTT, no RSA-PSS
 [BoringSSL](https://boringssl.googlesource.com/boringssl/) | C | C/S | -23,-28 |  P-256, X25519, HelloRetryRequest, resumption
 [Wireshark](https://www.wireshark.org) | C | other | -18 to -28 | Full decryption and dissection support for drafts 19-21 since 2.4.0 ([keylog format](https://developer.mozilla.org/en-US/docs/Mozilla/Projects/NSS/Key_Log_Format)). Supports 18-21 since 2.4.2, -22 since 2.4.3, -23 since 2.4.5, -24/-25/-26 (+0RTT trial decryption) since 2.5.1. [Tracking bug](https://bugs.wireshark.org/bugzilla/show_bug.cgi?id=12779).
 [picotls](https://github.com/h2o/picotls)| C | C/S | -18,-21,-23,-26 | P-256, X25519, HelloRetryRequest, resumption, 0-RTT
-[rustls](https://github.com/ctz/rustls) | Rust | C/S | -22 | P-256/P-384/curve25519, HRR, resumption |
+[rustls](https://github.com/ctz/rustls) | Rust | C/S | -28 (final on branch) | P-256/P-384/curve25519, HRR, resumption, 0-RTT client |
 [Haskell tls](https://github.com/kazu-yamamoto/hs-tls/tree/tls13) | Haskell | C/S | -28 | ECDHE w/ P* and X*, full, HRR, PSK, 0RTT
 [Leto](https://github.com/Drawaes/Leto/tree/master) | C# | S | -18 | DHE, X25519, AES, no PSK no 0RTT. Tested against NSS
 [OpenSSL](https://www.openssl.org) | C | C/S | -26/-27/-28 | P-256, P-384, P-521, X25519, X448, Ed25519, Ed448, HelloRetryRequest, resumption, PSK, 0-RTT, CCS, cookies, stateless server, Post-handshake auth, KeyUpdate, RSA-PSS certs, no FFDHE
@@ -55,7 +55,7 @@ Implementation | Version | URL
 BoringSSL+nginx | -28 | https://enabled.tls13.com 
 [mod_nss](https://fedorahosted.org/mod_nss/) | -28 | https://tls13.crypto.mozilla.org/ 
 BoringSSL | -22, -23 | https://tls.ctf.network/
-rustls+nginx | -22 | https://rustls.jbp.io/
+rustls+nginx | RFC8446 | https://rustls.jbp.io/
 picotls+H2O | -18 | https://h2o.examp1e.net
 Haskell tls | -28 | https://mew.org/
 OpenSSL | -18 | https://tls13.baishancloud.com/
