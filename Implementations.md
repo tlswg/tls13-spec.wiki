@@ -11,7 +11,7 @@ name | language | role(s) | [version](Implementations#version-negotiation) | fea
 ProtoTLS | JavaScript | C/S | -13 | EC/DHE/PSK, no HelloRetryRequest
 miTLS | F* | C/S | -21 | EC/DHE/PSK/0-RTT, no RSA-PSS 
 [Tris](https://github.com/cloudflare/tls-tris) | Go | S | -22 | ECDHE/PSK/0-RTT, no HelloRetryRequest
-[BoringSSL](https://boringssl.googlesource.com/boringssl/) | C | C/S | -23,-28 |  P-256, X25519, HelloRetryRequest, resumption
+[BoringSSL](https://boringssl.googlesource.com/boringssl/) | C | C/S | -23, -28, RFC 8446 |  P-256, X25519, HelloRetryRequest, resumption, 0-RTT, KeyUpdate
 [Wireshark](https://www.wireshark.org) | C | other | -18 to -28, RFC 8446 | Full decryption and dissection support for drafts 19-21 since 2.4.0 ([keylog format](https://developer.mozilla.org/en-US/docs/Mozilla/Projects/NSS/Key_Log_Format)). Supports 18-21 since 2.4.2, -22 since 2.4.3, -23 since 2.4.5, -24 to -28 (+0RTT trial decryption) since 2.6.0. [Tracking bug](https://bugs.wireshark.org/bugzilla/show_bug.cgi?id=12779).
 [picotls](https://github.com/h2o/picotls)| C | C/S | -18,-21,-23,-26 | P-256, X25519, HelloRetryRequest, resumption, 0-RTT
 [rustls](https://github.com/ctz/rustls) | Rust | C/S | -28 (final on branch) | P-256/P-384/curve25519, HRR, resumption, 0-RTT client |
