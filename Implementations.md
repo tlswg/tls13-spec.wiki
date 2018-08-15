@@ -22,7 +22,7 @@ miTLS | F* | C/S | -21 | EC/DHE/PSK/0-RTT, no RSA-PSS
 [GnuTLS](https://www.gnutls.org) | C | C/S | -28 | P-256, P-384, X25519, FFDHE, RSA-PSS (keys and certs), HelloRetryRequest, KeyUpdate, Post-Handshake Auth
 [tlslite-ng](https://github.com/tomato42/tlslite-ng) | Python | C/S | -28 | ECDHE (all), EdDHE (X25519, X448), FFDHE (all), AES-GCM, Chacha20, HelloRetryRequest, RSA, RSA-PSS keys and certificate signatures, cookie extension, CCS, PSK, resumption, no ECDSA certificates, no client auth, no 0-RTT
 [tlsfuzzer](https://github.com/tomato42/tlsfuzzer) | Python | C (other) | -28 | ECDHE (all), EdDHE (x25519, X448), FFDHE (all), AES-GCM, Chacha20, RSA, HelloRetryRequest, CCS, cookie extension, PSK, resumption
-[SwiftTLS](https://github.com/nsc/SwiftTLS) | Swift | C/S | -26,-28 |  ECDHE, P-256, 0-RTT, HelloRetryRequest
+[SwiftTLS](https://github.com/nsc/SwiftTLS) | Swift | C/S | -26,-28, RFC 8446 |  ECDHE, P-256, 0-RTT, HelloRetryRequest
 
 # Version Negotiation
 
@@ -64,4 +64,4 @@ OpenSSL | -22 | https://tls13.baishancloud.com:44344/
 OpenSSL+nginx | -26 | https://tls14.com/
 OpenSSL+nginx | -28 | https://tls13.pinterjann.is/
 OpenSSL | -23 | https://tls13.akamai.io/
-SwiftTLS | -26,-28 | https://swifttls.org/
+SwiftTLS | -26,-28, RFC8446 | https://swifttls.org/
