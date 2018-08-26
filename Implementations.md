@@ -23,6 +23,7 @@ miTLS | F* | C/S | -28 | EC/DHE/PSK/0-RTT, no RSA-PSS, no post-HS-auth, no ESNI
 [tlslite-ng](https://github.com/tomato42/tlslite-ng) | Python | C/S | -28 | ECDHE (all), EdDHE (X25519, X448), FFDHE (all), AES-GCM, Chacha20, HelloRetryRequest, RSA, RSA-PSS keys and certificate signatures, cookie extension, CCS, PSK, resumption, no ECDSA certificates, no client auth, no 0-RTT
 [tlsfuzzer](https://github.com/tomato42/tlsfuzzer) | Python | C (other) | -28 | ECDHE (all), EdDHE (x25519, X448), FFDHE (all), AES-GCM, Chacha20, RSA, HelloRetryRequest, CCS, cookie extension, PSK, resumption
 [SwiftTLS](https://github.com/nsc/SwiftTLS) | Swift | C/S | -26,-28, RFC 8446 |  ECDHE, P-256, 0-RTT, HelloRetryRequest
+[JSSE/JDK](http://java.oracle.com) | Java | C/S | RFC 8446 | **JDK 11 only:**  All required extensions and algorithms, ECDHE (all), FFDHE, RSA-PSS certs/signatures, PSK resumption, HelloRetryRequest, cookie extension, post handshake messages (NewSessionTicket/KeyUpdate), OCSP Stapling, Middlebox compatibility mode.  **No support for:** previous drafts, 0-RTT, CCM, x25519/x448 & ChaCha20/Poly1305 (although JCA/JCE support is now available in JDK 11), SCT, post_handshake_auth. 
 
 # Version Negotiation
 
