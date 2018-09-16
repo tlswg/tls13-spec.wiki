@@ -66,5 +66,5 @@ OpenSSL+nginx | -26 | https://tls14.com/
 OpenSSL+nginx | RFC8446 | https://tls13.pinterjann.is/
 OpenSSL | -23 | https://tls13.akamai.io/
 SwiftTLS | -26,-28, RFC8446 | https://swifttls.org/
-Tris | -28 (only) | https://gotls13.amongbytes.com/
+Tris | RFC 8446 | https://gotls13.amongbytes.com/
 Tris+Caddy | RFC 8446 | https://www.henrock.net/
