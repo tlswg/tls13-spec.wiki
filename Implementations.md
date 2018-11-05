@@ -39,8 +39,9 @@ Available in all versions.  TLS 1.3 is enabled by default from Firefox 60 (draft
 ## Chrome
 
 Need Chrome Version 57, uses BoringSSL (draft -18). Chrome 65 has implemented draft-22 and draft-23.
+Chromium 70 supports draft-23, draft-28 and final.
 
-Go to `chrome://flags/#tls13-variant` and set the TLS 1.3 variant to `Enabled (Draft)` (observed in Chromium 61).
+Go to `chrome://flags/#tls13-variant` and set the TLS 1.3 variant to `Enabled (Final)` (observed in Chromium 70).
 
 ## Safari
 
