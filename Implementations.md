@@ -4,7 +4,7 @@ Here's a list of implementations of TLS 1.3.  Add your own.  Talk to [@martintho
 
 name | language | role(s) | [version](Implementations#version-negotiation) | features/limitations
 --- | --- | --- | --- | ---
-[fizz](https://github.com/facebookincubator/fizz/) | C++ | C/S | -28 | Based on libsodium, includes secure design abstractions. Zero-copy for advanced performance.
+[fizz](https://github.com/facebookincubator/fizz/) | C++ | C/S | RFC 8446 | Based on libsodium, includes secure design abstractions. Zero-copy for advanced performance.
 [NSS](https://hg.mozilla.org/projects/nss) | C | C/S | RFC 8446 | Almost everything, except post-handshake auth and X448
 [Mint](https://github.com/bifurcation/mint) | Go | C/S | -18 | PSK resumption, 0-RTT, HRR
 [nqsb](https://github.com/mirleft/ocaml-tls/tree/tls13) | OCaml | C/S | -11 | PSK/DHE-PSK, no EC*, no client auth, no 0RTT -- live server at tls13test.nqsb.io port 4433, records traces, ping [@hannesm](https://github.com/hannesm), contains a static PSK/DHE_PSK token: id: 0x0000 <details><summary>secret:</summary> 0x000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f</details>
