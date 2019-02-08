@@ -35,7 +35,7 @@ Versions should advertise a draft version of TLS 1.3 as `{0x7f, <version-number>
 
 ## Firefox
 
-Available in all versions.  TLS 1.3 is enabled by default from Firefox 60 (draft 23) on. Firefox 61 will support the final draft 28. On earlier versions, TLS 1.3 is disabled by default on the Release channel (set `security.tls.version.max` to 4 in `about:config` to enable it).
+Available in all versions.  TLS 1.3 is enabled by default from Firefox 60 (draft 23) on. Firefox 61 will support the final draft 28. On earlier versions, TLS 1.3 is disabled by default on the Release channel (set `security.tls.version.max` to 4 in `about:config` to enable it). Firefox 63 supports the final version.
 
 ## Chrome
 
