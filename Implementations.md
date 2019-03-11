@@ -58,15 +58,14 @@ Implementation | Version | URL
 --- | --- | ---
 BoringSSL+nginx | -28 | https://enabled.tls13.com 
 [mod_nss](https://fedorahosted.org/mod_nss/) | -28 | https://tls13.crypto.mozilla.org/ 
-BoringSSL | -23, -28, RFC8446 | https://tls.ctf.network/
-rustls+nginx | RFC8446 | https://rustls.jbp.io/
+BoringSSL | -23, -28, RFC 8446 | https://tls.ctf.network/
+rustls+nginx | RFC 8446 | https://rustls.jbp.io/
 picotls+H2O | -18 | https://h2o.examp1e.net
 Haskell tls | -28 | https://mew.org/
 OpenSSL | -18 | https://tls13.baishancloud.com/
 OpenSSL | -22 | https://tls13.baishancloud.com:44344/
 OpenSSL+nginx | -26 | https://tls14.com/
-OpenSSL+nginx | RFC8446 | https://tls13.pinterjann.is/
-SwiftTLS | -26,-28, RFC8446 | https://swifttls.org/
+OpenSSL+nginx | RFC 8446 | https://tls13.pinterjann.is/
+SwiftTLS | -26,-28, RFC 8446 | https://swifttls.org/
 Tris+Caddy | RFC 8446 | https://www.henrock.net/
-**Discontinued:**
-OpenSSL | -23 | https://tls13.akamai.io/ 
+OpenSSL | RFC 8446 | https://tls13.akamai.io/ 
